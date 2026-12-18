@@ -1,11 +1,9 @@
 <a href="https://hyrivera.com">
-  <img src="assets/banner.svg" width="100%" alt="Blueprint title sheet. Hector Rivera, software engineer, Greater Orlando, Florida. Systems drawn first. Built to spec. Checked before merge.">
+  <img src="assets/banner.svg" width="100%" alt="Blueprint title sheet. Hector Rivera, software engineer, Greater Orlando, Florida. In service since 2017.">
 </a>
 
-I design, build, and run whole systems.
-
-- At accesso, I build Java and Spring Boot services for a global e-commerce platform. I also build the checks that keep AI-written code safe to merge.
-- At [HYRMedia](https://hyrmedia.com), the studio I co-founded, I build iOS apps, their backends, and their sites.
+- At accesso, I build Java and Spring Boot services for the e-commerce platform. I also build the CI checks on AI-written diffs.
+- At [HYRMedia](https://hyrmedia.com), the studio I co-founded, I build iOS and Android apps, a desktop app, their backends, and their sites.
 
 ## Schedule of dimensions
 
@@ -13,7 +11,7 @@ I design, build, and run whole systems.
 | :-: | :-- | --: |
 | A | In service since 2017 | 8+ years |
 | B | Services on the platform | 30 |
-| C | Services architected from scratch | 5 |
+| C | Services built from scratch | 5 |
 | D | Validation gates | 4 |
 | E | Deploy time | −25% |
 | F | Transactions a day | 10⁶+ |
@@ -23,24 +21,26 @@ I design, build, and run whole systems.
 
 | Detail | Work | Materials |
 | :-: | :-- | :-- |
-| A | **Agent harness** at accesso<br>Deterministic checks define correct code for the model. A review job compresses each diff, so the model reads less and still finds the issues. | ArchUnit, SonarLint, PMD, SpotBugs, GitHub Actions |
-| B | **[What's The Hundo?](https://apps.apple.com/us/app/whats-the-hundo/id6788247121)**<br>An iOS app on the App Store. It shows the hundo catch CP for every raid boss in the current rotation. | Swift, SwiftUI, widgets, Live Activities |
-| C | **IV League**<br>A Pokémon GO PvP companion for iOS, in development. Its Go battle engine runs behind a Cloudflare Worker. | SwiftUI, Go, Cloudflare Workers |
-| D | **[Little Thrills](https://hyrmedia.com)**<br>A mobile app to rate theme park rides on thrill and kid-friendliness. | |
-| E | **[ARSPoGo.com](https://arspogo.com)**<br>A Pokémon GO trainer lookup site. Its Discord slash commands search profiles and track lucky friends. | TypeScript, React, Supabase |
-| F | **[Team Tracker](https://battle.hyrivera.com/)**<br>A team manager for Battle Frontier Pokémon GO PvP. Captains set the lineups and score the bouts. | Discord sign-in |
-| G | **Sparky Bot**<br>A Discord bot for gaming communities. It runs custom commands, moderation helpers, and small automation jobs. | JavaScript, Discord.js |
-| H | **[Scrum Poker](https://github.com/hyrmedia-hector/scrum-poker)**<br>A real-time planning poker site. Durable Objects hold the room state, and D1 keeps the vote history. | React, Cloudflare Workers, Durable Objects, D1 |
+| A | **Review pipeline** at accesso<br>ArchUnit, SonarLint, PMD, and SpotBugs check each AI-written diff. A review job compresses the diff before the model reads it. | ArchUnit, SonarLint, PMD, SpotBugs, GitHub Actions |
+| B | **[PvPRank.win](https://pvprank.win)**<br>Pokémon GO PvP rankings and Training Battles. A Discord bot organizes tournaments, and an admin dashboard handles support tickets. | Cloudflare Workers |
+| C | **[PvPRank Studio](https://studio.pvprank.win)**<br>A Rust desktop app to design Pokémon GO PvP cups, simulate battles, and test format balance. [Source](https://github.com/HYRMedia-LLC/pvprank-studio). | Rust |
+| D | **[pvpoke-rust](https://github.com/HYRMedia-LLC/pvpoke-rust)**<br>A Rust port of PvPoke's battle simulator and ranking engine. | Rust |
+| E | **[What's The Hundo?](https://thehundo.app)**<br>An iOS and Android raid guide on the [App Store](https://apps.apple.com/us/app/whats-the-hundo/id6788247121) and [Google Play](https://play.google.com/store/apps/details?id=com.hyrmedia.hundoandroid). It shows the hundo catch CP for every raid boss in the current rotation. | Swift, SwiftUI, Kotlin, widgets, Live Activities, Cloudflare Workers |
+| F | **[IV League](https://ivleague-pogo.app)**<br>A Pokémon GO PvP companion for iOS, in open beta. Its Go and Rust battle engine runs behind a Cloudflare Worker. | SwiftUI, Go, Rust, Cloudflare Workers |
+| G | **[ARSPoGo.com](https://arspogo.com)**<br>A Pokémon GO community site. It looks up trainers, lists raids and events, and runs Discord slash commands. | TypeScript, React, Supabase |
+| H | **[Team Tracker](https://battle.hyrivera.com/)**<br>A team manager for Battle Frontier Pokémon GO PvP. Captains set the lineups and score the bouts. | Discord sign-in |
+| I | **Booking engine**<br>Durable Objects store the slots, staff auth, notices, consent, and retention for each tenant. | Cloudflare Workers, Durable Objects |
+| J | **[Agent skills](https://github.com/hyrmedia-hector/skills)**<br>Install with `npx skills add hyrmedia-hector/skills`, or as a Claude Code plugin. | Claude Code |
 
 ## Materials
 
 | Group | Material |
 | :-- | :-- |
-| Languages | Java, Go, SQL, TypeScript, Swift |
+| Languages | Java, Go, Rust, SQL, TypeScript, Swift, Kotlin |
 | Backend and data | Spring Boot, Apache Kafka, PostgreSQL, MySQL, Microsoft SQL Server, Redis |
-| Cloud and DevOps | AWS, Docker, GitHub Actions, Gradle, Cloudflare Workers, Vercel |
+| Cloud and DevOps | AWS, Docker, GitHub Actions, Gradle, Cloudflare Workers, Durable Objects, Vercel |
 | Web and mobile | SwiftUI, Next.js, TanStack |
-| AI and agentic tooling | Claude Code, AWS Bedrock, Codex, OpenCode, Pi, MCP |
+| AI tooling | Claude Code, AWS Bedrock, Codex, OpenCode, Pi, MCP |
 
 ## Request
 

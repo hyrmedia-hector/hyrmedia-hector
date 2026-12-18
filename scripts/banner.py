@@ -114,8 +114,6 @@ parts.append(arrow(NAME_X + name_w, DIM_Y, 1))
 parts.append(lettering(DIM_TEXT, dim_mid, DIM_Y + 6, 17, tracking=0.09, anchor="middle", fill=MARK))
 
 parts.append(lettering("SOFTWARE ENGINEER", NAME_X, 274, 40, tracking=0.2))
-parts.append(lettering("SYSTEMS DRAWN FIRST.  BUILT TO SPEC.  CHECKED BEFORE MERGE.",
-                       NAME_X, 336, 17, tracking=0.09, opacity=0.72))
 
 # Compass mark from hyrivera.com. The yellow arc is drawn once when the image loads, on top of
 # a faint arc that stays in view if a renderer stops the animation at its first frame.
@@ -153,7 +151,7 @@ for x, y, label, value in cells:
 
 svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t d">
 <title id="t">Hector Rivera, software engineer</title>
-<desc id="d">A blueprint title sheet. Systems drawn first. Built to spec. Checked before merge. Greater Orlando, Florida.</desc>
+<desc id="d">Blueprint title sheet. Hector Rivera, software engineer, Greater Orlando, Florida. In service since 2017.</desc>
 <style>
 .arc{{stroke-dasharray:1;animation:sweep 1.4s cubic-bezier(.62,.04,.18,1) .5s both}}
 @keyframes sweep{{from{{stroke-dashoffset:1}}to{{stroke-dashoffset:0}}}}
